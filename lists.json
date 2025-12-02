@@ -1,0 +1,50 @@
+{
+  "categories": [
+    "Plans & Permits",
+    "Preparation",
+    "Underground",
+    "Trash",
+    "Rough Structure",
+    "Waterproofing",
+    "Rough Framing",
+    "Insulation",
+    "Drywall",
+    "Drywall Texture",
+    "Interior Trim",
+    "Exterior Finishes",
+    "Exterior Structures",
+    "HVAC",
+    "Roof",
+    "Solar Panels",
+    "Rough Plumbing",
+    "Rough Electrical",
+    "Windows",
+    "Doors",
+    "Flooring",
+    "Stair Case",
+    "Ceramic Tile",
+    "Cabinets",
+    "Countertops",
+    "Paint",
+    "Appliances",
+    "Finish Plumbing",
+    "Finish Electrical",
+    "Landscaping",
+    "Clean-up",
+    "Manufactured Units Assembler",
+    "Profit & Overhead"
+  ],
+  "units": [
+    "Each",
+    "SF",
+    "LF",
+    "SY",
+    "CY",
+    "HR",
+    "DAY",
+    "LS"
+  ],
+  "vendors": [
+    "Home Depot"
+  ]
+}
